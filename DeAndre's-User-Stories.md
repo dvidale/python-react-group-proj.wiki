@@ -1,40 +1,53 @@
 # DeAndre's User Stories
 
 UberEats Clone, an UberEats clone, is a website for users to order delivery and rate restaurants and services.
-
 ## **1. Restaurants**
-* Users should be able to view all restaurants for delivery.
 * As a logged in or not logged in user, I want to view all restaurants for delivery.
-* So I can preview restaurants that are available before deciding if I want to order.
+    * So I can preview restaurants that are available before deciding if I want to order.
 
 
 * Users should be able to create a restaurant.
-As a logged in user, I want to be able to create a new restaurant.
-* When I'm on the `/new-restaurant` page:
-* I can fill out details about a new restaurant and submit them.
-* Blah blah validation
-* After I submit the restaurant details successfully, I want to see the restaurant added to a page `/current/my-restaurants` for managing my restaurants.
+* As a logged in user, I want to be able to create a new restaurant.
+    * When I'm on the `/new-restaurant` page:
+        * I can fill out details about a new restaurant in a form and submit them.
+        * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `/current/my-restaurants` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
+        * When I enter invalid data in the new restaurant form:
+            * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+                * So that I can try again without needing to refill forms I entered valid data into.
 
-* Users should be able to update their restaurant(s).
-* Users should be able to delete their restaurant(s).
+* As a logged in user and owner of a restaurant, I want to be able to update my restaurants.
+    * I would like the website to show all of my restaurants on one page to manage them `/current/my-restaurants`
+    * When I click on one of my restaurants from the management page, I would the website to show me a form on `/restaurants/update/:id` with my current restaurant information prefilled
+    * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form `/restaurants/update/:id`
+        * So I can conveniently update details about my restaurants anywhere on the website
+    * I want to be able to edit the information in the form and submit it to update the restaurant details
+    * When I successfully submit an update for my restaurant:
+        * I would like the website to show me an alert that says 'Update Successful' with a button that says "OK"
+        * When I click the "OK" button, I would like the website to redirect me to `/restaurants/:id` to see the restaurant's details with the submitted updates
+    * When I enter invalid data in the update restaurant form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+            * So that I can try again without needing to refill forms I entered valid data into.
 
-## **2. Reviews**
-* Users should be able to view all reviews on a restaurant.
-* Users should be able to create a review for a restaurant.
-* Users should be able to update their review for a restaurant.
-* Users should be able to delete their review from a restaurant.
+* As a logged in user and owner of a restaurant, I want to be able to delete my restaurant(s).
+    * I would like the website to include a "Delete" button on the restaurant management page `/current/my-restaurants` next to each restaurant
+    * I would like the website to include a "Delete Restaurant" button on the details page `/restaurants/:id`
+    * When I click on the "Delete" or "Delete Restaurant" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
+    * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
+        * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/current/my-restaurants` and show me the restaurant is no longer in my list.
+    * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currenty viewing.
 
-## **3. Shopping Cart**
-* Users should be able to view all products added to their cart.
-* Users should be able to add products to their shopping cart.
-* Users should be able to remove products from their shopping cart.
-* Users should be able to perform a "transaction" to complete their purchase.
 
 ## **4. Menu Items**
-* Users should be able to view all menu items for a restaurant.
-* Users should be able to add menu items to their restaurants.
-* Users should be able to update menu items on their restaurants.
-* Users should be able to delete menu items from their restaurants.
+* As a logged in or not logged in user, I want to be able to view all menu items for a restaurant
+    * So I can determine if the restaurant has what I want before signing up to place an order
+* As a logged in user, I would like the website to include buttons to add items to my shopping cart
+
+
+
+
+
+
+
 
 ## **5. Bonus: Search**
 * Users should be able to search for restaurants.
