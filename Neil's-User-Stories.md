@@ -9,7 +9,7 @@
 ## **Create a Review**
 **Users should be able to create a review for a restaurant.**
 * As a logged-in user, I want to be able to create a review for a specific restaurant.
-* When I am on the `/restaurants/:id` page, I can write and submit a review, enabling me to share my experience with the restaurant on the platform.
+* When I am on the `/restaurants/:id` page, I can write and submit a review, enabling me to share my experience with the restaurant.
 
 ## **Update a Review**
 **Users should be able to update their reviews for a restaurant.**
