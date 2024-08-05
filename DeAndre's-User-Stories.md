@@ -9,6 +9,7 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 ## Create a New Restaurant
 * Users should be able to create a restaurant.
 * As a logged in user, I want to be able to create a new restaurant.
+* I would like the website to include a button on the front page that says "Create Restaurant" that takes me to the `/restaurants/new` page
     * When I'm on the `/new-restaurant` page:
         * I can fill out details about a new restaurant in a form and submit them.
         * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `/current/my-restaurants` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
