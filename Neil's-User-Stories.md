@@ -4,7 +4,7 @@
 
 **Users should be able to view all reviews on a restaurant.**
 * As a user, whether logged in or logged out, I want to be able to view all reviews for a specific restaurant.
-* When I am on the `/restaurant/:id page`, I want to see all the reviews written for that restaurant, allowing me to gather input and opinions from other users about their experiences.
+* When I am on the `/restaurant/:id` page, I want to see all the reviews written for that restaurant, allowing me to gather input and opinions from other users about their experiences.
 
 ## **Create a Review**
 **Users should be able to create a review for a restaurant.**
