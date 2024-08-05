@@ -1,11 +1,12 @@
 # DeAndre's User Stories
 
 UberEats Clone, an UberEats clone, is a website for users to order delivery and rate restaurants and services.
-## **1. Restaurants**
+## View All Restaurants
+
 * As a logged in or not logged in user, I want to view all restaurants for delivery.
     * So I can preview restaurants that are available before deciding if I want to order.
 
-
+## Create a New Restaurant
 * Users should be able to create a restaurant.
 * As a logged in user, I want to be able to create a new restaurant.
     * When I'm on the `/new-restaurant` page:
@@ -15,6 +16,7 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill forms I entered valid data into.
 
+## Update a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to update my restaurants.
     * I would like the website to show all of my restaurants on one page to manage them `/current/my-restaurants`
     * When I click on one of my restaurants from the management page, I would the website to show me a form on `/restaurants/update/:id` with my current restaurant information prefilled
@@ -28,6 +30,7 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
             * So that I can try again without needing to refill forms I entered valid data into.
 
+## Delete a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to delete my restaurant(s).
     * I would like the website to include a "Delete" button on the restaurant management page `/current/my-restaurants` next to each restaurant
     * I would like the website to include a "Delete Restaurant" button on the details page `/restaurants/:id`
@@ -37,7 +40,7 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
     * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currenty viewing.
 
 
-## **4. Menu Items**
+## View all Menu Items
 * As a logged in or not logged in user, I want to be able to view all menu items for a restaurant
     * So I can determine if the restaurant has what I want before signing up to place an order
 * As a logged in user, I would like the website to include buttons to add items to my shopping cart
