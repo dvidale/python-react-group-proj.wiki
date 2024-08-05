@@ -1,4 +1,4 @@
-# Features List
+# Hayden's User Stories
 
 UberEats Clone, an UberEats clone, is a website for users to order delivery and rate restaurants and services.
 
