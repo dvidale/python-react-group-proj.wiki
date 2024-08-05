@@ -19,9 +19,9 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 > * if im not logged in I should not be able to see the cart.
 > > * The cart should be initially empty until something is added to the cart.
 * As a User I should be able to add products to the shopping cart.
-> * adding an item to my cart should update the total price for the item with tax and driver fee
+> * adding an item to my cart should update the cart's total price for the item with tax and driver fee
 * As a User I should be able to remove products from the shopping cart.
-> * removing an item should again update the total price for the item with tax and driver fee 
+> * removing an item should again update the cart's total price for the item with tax and driver fee 
 * As a User I should be able to perform a "transaction" to complete a purchase.
 *> clicking "PURCHASE" should initiate a 'POST' request 
 *> > After validating a purchase, I should be redirected to the '/tracking-purchase' screen
