@@ -4,7 +4,17 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 
 ## **1. Restaurants**
 * Users should be able to view all restaurants for delivery.
+* As a logged in or not logged in user, I want to view all restaurants for delivery.
+* So I can preview restaurants that are available before deciding if I want to order.
+
+
 * Users should be able to create a restaurant.
+As a logged in user, I want to be able to create a new restaurant.
+* When I'm on the `/new-restaurant` page:
+* I can fill out details about a new restaurant and submit them.
+* Blah blah validation
+* After I submit the restaurant details successfully, I want to see the restaurant added to a page `/current/my-restaurants` for managing my restaurants.
+
 * Users should be able to update their restaurant(s).
 * Users should be able to delete their restaurant(s).
 
