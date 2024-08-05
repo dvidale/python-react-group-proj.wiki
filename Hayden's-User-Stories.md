@@ -15,7 +15,7 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 * Users should be able to delete their review from a restaurant.
 
 ## **3. Shopping Cart**
-* As a logged in User I should be able to view all products added to my cart.
+* As a logged in User I should be able to view all products added to my cart at '/cart'.
 > * if im not logged in I should not be able to see the cart.
 > > * The cart should be initially empty until something is added to the cart.
 * As a User I should be able to add products to the shopping cart.
