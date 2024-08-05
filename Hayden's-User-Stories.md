@@ -15,15 +15,23 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 * Users should be able to delete their review from a restaurant.
 
 ## **3. Shopping Cart**
-* Users should be able to view all products added to their cart.
-* Users should be able to add products to their shopping cart.
-* Users should be able to remove products from their shopping cart.
-* Users should be able to perform a "transaction" to complete their purchase.
+* As a logged in User I should be able to view all products added to my cart.
+> * if im not logged in I should not be able to see the cart.
+> > * The cart should be initially empty until something is added to the cart.
+* As a User I should be able to add products to the shopping cart.
+> * adding an item to my cart should update the total price for the item with tax and driver fee
+* As a User I should be able to remove products from the shopping cart.
+> * removing an item should again update the total price for the item with tax and driver fee 
+* As a User I should be able to perform a "transaction" to complete a purchase.
+*> clicking "PURCHASE" should initiate a 'POST' request 
+*> > After validating a purchase, I should be redirected to the '/tracking-purchase' screen
 
 ## **4. Menu Items**
 * Users should be able to view all menu items for a restaurant.
 * Users should be able to add menu items to their restaurants.
-* Users should be able to update menu items on their restaurants.
+* As a User I should be able to update menu items on the restaurants.
+*> Clicking EDIT on an item should pop up a model form for editing that items details
+*> > after SAVE CHANGES I should be redirected back to the item page with the updated item
 * Users should be able to delete menu items from their restaurants.
 
 ## **5. Bonus: Search**
