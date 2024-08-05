@@ -26,10 +26,10 @@ Users should be able to add menu items to their restaurants.
 Users should be able to update menu items on their restaurants.
 Users should be able to delete menu items from their restaurants.
 
-## **4. Bonus: Search**
+## **5. Bonus: Search**
 Users should be able to search for restaurants.
 Users should be able to view the results of their search.
 
-## **5. Bonus: Past Order/Reorder**
+## **6. Bonus: Past Order/Reorder**
 Users should be able to view their past orders.
 Users should be able to reorder any of their past orders.
