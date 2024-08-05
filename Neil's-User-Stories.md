@@ -15,7 +15,7 @@
 ## **Update a Review**
 **Users should be able to update their reviews for a restaurant.**
 * As a logged-in user, I want to be able to edit my previously created review for a specific restaurant.
-* When I am on the `/restaurants/:id page`, I can update my review to correct any errors or to reflect changes in my experience with the restaurant.
+* When I am on the `/restaurants/:id` page, I can update my review to correct any errors or to reflect changes in my experience with the restaurant.
 
 ## **Delete a Review**
 **Users should be able to delete their reviews from a restaurant**.
