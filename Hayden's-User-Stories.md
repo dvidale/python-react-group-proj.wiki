@@ -29,8 +29,8 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 > > * item should be removed and if there is no more items, cart should display 'nothing in cart' and total is '0'
 ### Purchasing Cart
 * As a User I should be able to perform a "transaction" to complete a purchase.
-> *clicking "PURCHASE" should initiate a `'POST'` request 
-> > *After validating a purchase, I should be redirected to the '/tracking-purchase' screen
+> * clicking "PURCHASE" should initiate a `'POST'` request 
+> > * After validating a purchase, I should be redirected to the '/tracking-purchase' screen
 
 ## **4. Menu Items**
 * Users should be able to view all menu items for a restaurant.
