@@ -29,5 +29,5 @@ DashDine is a website for users to order delivery and rate restaurants and servi
 * Users should be able to view the results of their search. * Optional Feature
 
 ## **6. Bonus: Past Order/Reorder**
-* Users should be able to view their past orders. *** Optional Feature**
-* Users should be able to reorder any of their past orders. *** Optional Feature**
+* Users should be able to view their past orders. * Optional Feature
+* Users should be able to reorder any of their past orders. * Optional Feature
