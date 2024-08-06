@@ -13,14 +13,14 @@ DashDine is a website for users to order delivery and rate restaurants and servi
 * Users should be able to delete their reviews from a restaurant.
 
 ## **3. Shopping Cart***
-* Users should be able to view all menu items added to their cart. * partial CRUD
-* Users should be able to add menu items to their shopping cart. * partial CRUD
+* Users should be able to view all menu items added to their cart. * Will be included as part of partial CRUD feature
+* Users should be able to add menu items to their shopping cart. * Will be included as part of partial CRUD feature
 * Users should be able to remove menu items from their shopping cart.
 * Users should be able to perform a "transaction" to complete their purchase.
 
 ## **4. Menu Items***
-* Users should be able to view all menu items for a restaurant. * partial CRUD
-* Users should be able to add menu items to their restaurants. * partial CRUD
+* Users should be able to view all menu items for a restaurant. * Will be included as part of partial CRUD feature
+* Users should be able to add menu items to their restaurants. * Will be included as part of partial CRUD feature
 * Users should be able to update menu items on their restaurants.
 * Users should be able to delete menu items from their restaurants.
 
