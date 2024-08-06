@@ -1,5 +1,7 @@
 DashDine is a website for users to order delivery and rate restaurants and services.
 
+* - Indicates partial CRUD feature
+
 ## **1. Restaurants**
 * Users should be able to view all restaurants for delivery.
 * Users should be able to create a restaurant.
@@ -9,16 +11,16 @@ DashDine is a website for users to order delivery and rate restaurants and servi
 ## **2. Reviews**
 * Users should be able to view all reviews on a restaurant.
 * Users should be able to create a review for a restaurant.
-* Users should be able to update their review for a restaurant.
-* Users should be able to delete their review from a restaurant.
+* Users should be able to update their reviews for a restaurant.
+* Users should be able to delete their reviews from a restaurant.
 
-## **3. Shopping Cart**
+## **3. Shopping Cart ****
 * Users should be able to view all menu items added to their cart.
 * Users should be able to add menu items to their shopping cart.
 * Users should be able to remove menu items from their shopping cart.
 * Users should be able to perform a "transaction" to complete their purchase.
 
-## **4. Menu Items**
+## **4. Menu Items****
 * Users should be able to view all menu items for a restaurant.
 * Users should be able to add menu items to their restaurants.
 * Users should be able to update menu items on their restaurants.
