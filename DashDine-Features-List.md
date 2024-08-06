@@ -1,6 +1,4 @@
-# Features List
-
-UberEats Clone, an UberEats clone, is a website for users to order delivery and rate restaurants and services.
+DashDine is a website for users to order delivery and rate restaurants and services.
 
 ## **1. Restaurants**
 * Users should be able to view all restaurants for delivery.
