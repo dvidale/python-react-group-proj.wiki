@@ -36,8 +36,8 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 * Users should be able to view all menu items for a restaurant.
 * Users should be able to add menu items to their restaurants.
 * As a User I should be able to update menu items on the restaurants.
-> *Clicking EDIT on an item should pop up a model form for editing that items details
-> > *after SAVE CHANGES I should be redirected back to the item page with the updated item
+> * Clicking EDIT on an item should pop up a model form for editing that items details
+> > * after SAVE CHANGES I should be redirected back to the item page with the updated item
 * Users should be able to delete menu items from their restaurants.
 
 ## **5. Bonus: Search**
