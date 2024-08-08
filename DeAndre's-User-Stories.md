@@ -1,6 +1,4 @@
-# DeAndre's User Stories
-
-UberEats Clone, an UberEats clone, is a website for users to order delivery and rate restaurants and services.
+DashDine, an UberEats clone, is a website for users to order delivery and rate restaurants and services.
 ## View All Restaurants
 
 * As a logged in or not logged in user, I want to view all restaurants for delivery.
@@ -20,7 +18,7 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 ## Update a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to update my restaurants.
     * I would like the website to show all of my restaurants on one page to manage them `/current/my-restaurants`
-    * When I click on one of my restaurants from the management page, I would the website to show me a form on `/restaurants/update/:id` with my current restaurant information prefilled
+    * When I click on one of my restaurants from the management page, I would like the website to show me a form on `/restaurants/update/:id` with my current restaurant information prefilled
     * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form `/restaurants/update/:id`
         * So I can conveniently update details about my restaurants anywhere on the website
     * I want to be able to edit the information in the form and submit it to update the restaurant details
@@ -36,27 +34,12 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
     * I would like the website to include a "Delete" button on the restaurant management page `/current/my-restaurants` next to each restaurant
     * I would like the website to include a "Delete Restaurant" button on the details page `/restaurants/:id`
     * When I click on the "Delete" or "Delete Restaurant" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
-    * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
-        * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/current/my-restaurants` and show me the restaurant is no longer in my list.
-    * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currenty viewing.
+        * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
+            * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/current/my-restaurants` and show me the restaurant is no longer in my list.
+        * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currenty viewing.
 
 
 ## View all Menu Items
-* As a logged in or not logged in user, I want to be able to view all menu items for a restaurant
+* As a logged in or not logged in user, I want to be able to view all menu items for a restaurant on the restaurant's details page `/restaurants/:id`
     * So I can determine if the restaurant has what I want before signing up to place an order
 * As a logged in user, I would like the website to include buttons to add items to my shopping cart
-
-
-
-
-
-
-
-
-## **5. Bonus: Search**
-* Users should be able to search for restaurants.
-* Users should be able to view the results of their search.
-
-## **6. Bonus: Past Order/Reorder**
-* Users should be able to view their past orders.
-* Users should be able to reorder any of their past orders.
