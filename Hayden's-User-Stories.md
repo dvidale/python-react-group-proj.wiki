@@ -21,16 +21,16 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 ### Remove Item from Cart
 * As a user I want to remove an item from my shopping cart
 * So that I can update my cart if I change my mind
-###Update Item Quantity
+### Update Item Quantity
 * As a user I want to update the quantity of items in my shopping cart
 * So that I can buy more or fewer items as needed
-###View Cart Summary
+### View Cart Summary
 * As a user I want to view a summary of my shopping cart
 * So that I can see what items I have added and the total cost
-###Calculate Total Price
+### Calculate Total Price
 * As a user I want to see the total price of the items in my cart including taxes and shipping
 * So that I know how much I will be charged
-###View Cart from Any Page
+### View Cart from Any Page
 * As a user I want to access my shopping cart from any page in the application
 * So that I can quickly review and modify my cart
 
