@@ -72,5 +72,25 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
     * When I click on the "Delete" or "Delete Restaurant" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
         * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
             * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/current/my-restaurants` and show me the restaurant is no longer in my list.
-        * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currenty viewing.
+        * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currently viewing.
 
+## **View All Reviews**
+
+**Users should be able to view all reviews on a restaurant.**
+* As a user, whether logged in or logged out, I want to be able to view all reviews for a specific restaurant.
+* When I am on the `/restaurants/:id` page, I want to see all the reviews written for that restaurant, allowing me to gather input and opinions from other users about their experiences.
+
+## **Create a Review**
+**Users should be able to create a review for a restaurant.**
+* As a logged-in user, I want to be able to create a review for a specific restaurant.
+* When I am on the `/restaurants/:id` page, I can write and submit a review, enabling me to share my experience with the restaurant. However, if I am the owner of the restaurant, I cannot add a review.
+
+## **Update a Review**
+**Users should be able to update their reviews for a restaurant.**
+* As a logged-in user, I want to be able to edit my previously created review for a specific restaurant.
+* When I am on the `/restaurants/:id` page, I can update my review to correct any errors or to reflect changes in my experience with the restaurant. Only I should be able to edit my review, as the creator, and no one else.
+
+## **Delete a Review**
+**Users should be able to delete their reviews from a restaurant**.
+* As a logged-in user, I want to be able to delete a review I previously created for a specific restaurant.
+* When I am on the `/restaurants/:id page`, I can remove my review if I no longer want it publicly displayed because I've reconsidered my words.
