@@ -122,3 +122,12 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
     * So I can determine if the restaurant has what I want before signing up to place an order
 * As a logged in or logged out user, I would like the website to include buttons to add items to my shopping cart
 
+## **Add Menu Items**
+**Users should be able to add menu items to their restaurants.**
+* As a logged-in user and the owner of a restaurant, I want to be able to add menu items within my restaurant portal.
+* When I am on the `/my-restaurants/restaurants/:id` page, I want the ability to add menu items so that I can showcase a wide variety of dishes available for delivery from my restaurant.
+
+## **Update Menu Items**
+**Users should be able to update menu items under their restaurants.**
+* As a logged-in user and the owner of a restaurant, I want to be able to edit menu items within my restaurant portal.
+* When I am on the `/my-restaurants/restaurants/:id` page, I want the ability to update menu items so that I can adjust the availability of certain dishes, correct errors, or make changes to reflect the current offerings at my restaurant.
