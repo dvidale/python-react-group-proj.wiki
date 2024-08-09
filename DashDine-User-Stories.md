@@ -41,12 +41,6 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
     * So I can preview restaurants that are available before deciding if I want to order.
 
 
-##View Restaurant Details
-
- ‘/restaurant/:id’
-* As a logged in or not logged in user, I want to view the details about a restaurant
-* As a logged in owner of a restaurant, I want 
-
 ## Create a New Restaurant
 * Users should be able to create a restaurant.
 * As a logged in user, I want to be able to create a new restaurant.
