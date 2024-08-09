@@ -50,7 +50,7 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 * Users should be able to create a restaurant.
 * As a logged in user, I want to be able to create a new restaurant.
 * I would like the website to include a button on the front page that says "Create Restaurant" that takes me to the `/restaurants/new` page
-    * When I'm on the `/new-restaurant` page:
+    * When I'm on the `/restaurants/new` page:
         * I can fill out details about a new restaurant in a form and submit them.
         * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `/current/my-restaurants` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
         * When I enter invalid data in the new restaurant form:
@@ -59,8 +59,8 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 
 ## Update a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to update my restaurants.
-    * I would like the website to show all of my restaurants on one page to manage them `/current/my-restaurants`
-    * When I click on one of my restaurants from the management page, I would like the website to show me a form on `/restaurants/update/:id` with my current restaurant information prefilled
+    * I would like the website to show all of my restaurants on one page to manage them `/restaurants/current/my-restaurants`
+    * When I click on one of my restaurants from the management page, I would like the website to show me a form on ` /restaurants/current/my-restaurants/:id` with my current restaurant information prefilled
     * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form `/restaurants/update/:id`
         * So I can conveniently update details about my restaurants anywhere on the website
     * I want to be able to edit the information in the form and submit it to update the restaurant details
