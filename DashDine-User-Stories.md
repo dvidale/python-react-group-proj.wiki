@@ -141,4 +141,4 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 ## Remove Menu Items
 **Users should be able to delete menu items from their restaurants**
 * As a logged-in user and the owner of a restaurant, I want to be able to delete menu items within my restaurant portal.
-* When I am on the `/my-restaurants/restaurants/:id` page, I want the ability to delete menu items so that I can make changes to reflect the current offerings at my restaurant.
+* When I am on the `/restaurants/current/my-restaurants/:id` page, I want the ability to delete menu items so that I can make changes to reflect the current offerings at my restaurant.
