@@ -61,23 +61,23 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 * As a logged in user and owner of a restaurant, I want to be able to update my restaurants.
     * I would like the website to show all of my restaurants on one page to manage them `/restaurants/current/my-restaurants`
     * When I click on one of my restaurants from the management page, I would like the website to show me a form on ` /restaurants/current/my-restaurants/:id` with my current restaurant information prefilled
-    * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form `/restaurants/update/:id`
+    * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form ` /restaurants/current/my-restaurants/:id`
         * So I can conveniently update details about my restaurants anywhere on the website
     * I want to be able to edit the information in the form and submit it to update the restaurant details
     * When I successfully submit an update for my restaurant:
         * I would like the website to show me an alert that says 'Update Successful' with a button that says "OK"
-        * When I click the "OK" button, I would like the website to redirect me to `/restaurants/:id` to see the restaurant's details with the submitted updates
+        * When I click the "OK" button, I would like the website to redirect me to  `/restaurants/:id` to see the restaurant's details with the submitted updates
     * When I enter invalid data in the update restaurant form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
             * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Delete a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to delete my restaurant(s).
-    * I would like the website to include a "Delete" button on the restaurant management page `/current/my-restaurants` next to each restaurant
+    * I would like the website to include a "Delete" button on the restaurant management page `/restaurants/current/my-restaurants` next to each restaurant
     * I would like the website to include a "Delete Restaurant" button on the details page `/restaurants/:id`
     * When I click on the "Delete" or "Delete Restaurant" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
         * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
-            * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/current/my-restaurants` and show me the restaurant is no longer in my list.
+            * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/restaurants/current/my-restaurants` and show me the restaurant is no longer in my list.
         * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currently viewing.
 
 ## **View All Reviews**
