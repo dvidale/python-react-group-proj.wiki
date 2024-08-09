@@ -52,16 +52,16 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 * I would like the website to include a button on the front page that says "Create Restaurant" that takes me to the `/restaurants/new` page
     * When I'm on the `/restaurants/new` page:
         * I can fill out details about a new restaurant in a form and submit them.
-        * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `/current/my-restaurants` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
+        * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `/current` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
         * When I enter invalid data in the new restaurant form:
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Update a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to update my restaurants.
-    * I would like the website to show all of my restaurants on one page to manage them `/restaurants/current/my-restaurants`
-    * When I click on one of my restaurants from the management page, I would like the website to show me a form on ` /restaurants/current/my-restaurants/:id` with my current restaurant information prefilled
-    * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form ` /restaurants/current/my-restaurants/:id`
+    * I would like the website to show all of my restaurants on one page to manage them `/restaurants/current`
+    * When I click on one of my restaurants from the management page, I would like the website to show me a form on ` /restaurants/current/:id` with my current restaurant information prefilled
+    * When I click on the details page `/restaurants/:id` for a restaurant I own, I would like the website to include  a "Update Details" button to take me to the restaurant update form ` /restaurants/current/:id`
         * So I can conveniently update details about my restaurants anywhere on the website
     * I want to be able to edit the information in the form and submit it to update the restaurant details
     * When I successfully submit an update for my restaurant:
@@ -73,11 +73,11 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 
 ## Delete a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to delete my restaurant(s).
-    * I would like the website to include a "Delete" button on the restaurant management page `/restaurants/current/my-restaurants` next to each restaurant
+    * I would like the website to include a "Delete" button on the restaurant management page `/restaurants/current` next to each restaurant
     * I would like the website to include a "Delete Restaurant" button on the details page `/restaurants/:id`
     * When I click on the "Delete" or "Delete Restaurant" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
         * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
-            * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/restaurants/current/my-restaurants` and show me the restaurant is no longer in my list.
+            * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/restaurants/current` and show me the restaurant is no longer in my list.
         * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currently viewing.
 
 ## **View All Reviews**
@@ -131,14 +131,14 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 ## **Add Menu Items**
 **Users should be able to add menu items to their restaurants.**
 * As a logged-in user and the owner of a restaurant, I want to be able to add menu items within my restaurant portal.
-* When I am on the `/restaurants/current/my-restaurants/:id` page, I want the ability to add menu items so that I can showcase a wide variety of dishes available for delivery from my restaurant.
+* When I am on the `/restaurants/current/:id` page, I want the ability to add menu items so that I can showcase a wide variety of dishes available for delivery from my restaurant.
 
 ## **Update Menu Items**
 **Users should be able to update menu items under their restaurants.**
 * As a logged-in user and the owner of a restaurant, I want to be able to edit menu items within my restaurant portal.
-* When I am on the `/restaurants/current/my-restaurants/:id` page, I want the ability to update menu items so that I can adjust the availability of certain dishes, correct errors, or make changes to reflect the current offerings at my restaurant.
+* When I am on the `/restaurants/current/:id` page, I want the ability to update menu items so that I can adjust the availability of certain dishes, correct errors, or make changes to reflect the current offerings at my restaurant.
 
 ## Remove Menu Items
 **Users should be able to delete menu items from their restaurants**
 * As a logged-in user and the owner of a restaurant, I want to be able to delete menu items within my restaurant portal.
-* When I am on the `/restaurants/current/my-restaurants/:id` page, I want the ability to delete menu items so that I can make changes to reflect the current offerings at my restaurant.
+* When I am on the `/restaurants/current/:id` page, I want the ability to delete menu items so that I can make changes to reflect the current offerings at my restaurant.
