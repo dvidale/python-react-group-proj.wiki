@@ -24,7 +24,8 @@ UberEats Clone, an UberEats clone, is a website for users to order delivery and 
 ### Update Item Quantity
 * As a user I want to update the quantity of items in my shopping cart
 * So that I can buy more or fewer items as needed
-* I should be able to see if there isn 
+* I should be able to see if the item isn't available anymore. 
+* should be a max limit per item per user
 ### View Cart Summary
 * As a user I want to view a summary of my shopping cart
 * So that I can see what items I have added and the total cost
