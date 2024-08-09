@@ -117,3 +117,8 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 * As a user I want to access my shopping cart from any page in the application
 * So that I can quickly review and modify my cart
 
+## View all Menu Items
+* As a logged in or not logged in user, I want to be able to view all menu items for a restaurant on the restaurant's details page `/restaurants/:id`
+    * So I can determine if the restaurant has what I want before signing up to place an order
+* As a logged in or logged out user, I would like the website to include buttons to add items to my shopping cart
+
