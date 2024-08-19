@@ -16,7 +16,7 @@ DashDine is a website for users to order delivery and rate restaurants and servi
 * Users should be able to view all menu items added to their cart. 
 * Users should be able to add menu items to their shopping cart.
 * Users should be able to remove menu items from their shopping cart. 
-* Users should be able to perform a "transaction" to complete their purchase. * Future Feature
+* Users should be able to perform a "transaction" to complete their purchase.
 
 ## **4. Menu Items**
 * Users should be able to view all menu items for a restaurant.
