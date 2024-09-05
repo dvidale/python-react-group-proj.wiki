@@ -1,3 +1,5 @@
+##Slices of state
+
 | **Key**          | **Slice of State Structure**                                                                                                       | **Description**                                                  |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | `location`       | `{ city: "", state: "" }`                                                                                                          | Stores city and state for location data.                         |
@@ -8,6 +10,7 @@
 | `session`        | `{ user: { city: "Demo City", email: "demo@aa.io", first_name: "Demo", id: 1, last_name: "User", state: "Demo State", username: "Demo" } }` | Stores the logged-in user's session information.                 |
 | `shoppingCart`   | `{ items: [ ] }`                                                            | Manages the items added to the shopping cart.                    |
 
+## Whole state structure
 ```javascript
   state: {
     location: {
