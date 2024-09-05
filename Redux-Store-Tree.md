@@ -1,6 +1,8 @@
 | **Key**          | **Slice of State Structure**                                                                                                       | **Description**                                                  |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| `location`       | `{ city: "", state: "" }`                                                                                                          | Stores city and state for location data.                         |
+| `location`       | `{
+ city: "", state: "" 
+}`                                                                                                          | Stores city and state for location data.                         |
 | `menuItemRating` | `{ createMenuItemRating: {}, getMenuItemRating: {} }`                                                                               | Manages the ratings for menu items.                              |
 | `menuItems`      | `{ allArr: [], itemArr: [] }`                                                                                                      | Contains all menu items and specific restaurant items.           |
 | `restaurants`    | `{ AllRestaurants: { ... }, allCategories: [{ categ_name: 'Italian', id: 1, img_url: "fake_url" }, ...], selectedCategory: null, selectedRestaurant: {} }` | Stores restaurants, categories, and selected restaurant details. |
