@@ -26,8 +26,8 @@
       itemArr: []
     }
     restaurants: {
-      AllRestaurants: { ... }
-      allCategories: [ ... ]
+      AllRestaurants: { }
+      allCategories: [ ]
       selectedCategory: "Default is null, selected is categ_name string"
       selectedRestaurant: {}
     }
