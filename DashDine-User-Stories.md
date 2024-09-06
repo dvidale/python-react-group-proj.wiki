@@ -37,7 +37,7 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 
 ## View All Restaurants
 
-* As a logged in or not logged in user, I want to view all restaurants for delivery.
+* As a logged in or not logged in user, I want to view all restaurants for delivery from the home page `/` and the menus on the restaurant pages `/restaurants/:id`.
     * So I can preview restaurants that are available before deciding if I want to order.
 
 
@@ -47,7 +47,7 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 * I would like the website to include a button on the front page that says "Create Restaurant" that takes me to the `/restaurants/new` page
     * When I'm on the `/restaurants/new` page:
         * I can fill out details about a new restaurant in a form and submit them.
-        * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `/current` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
+        * When I am successful in submitting a new restaurant, I would like the website to redirect me to a page `restaurants/current` for managing my restaurants, where I will see the new restaurant added to my list of restaurants I own.
         * When I enter invalid data in the new restaurant form:
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill forms I entered valid data into.
@@ -60,8 +60,7 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
         * So I can conveniently update details about my restaurants anywhere on the website
     * I want to be able to edit the information in the form and submit it to update the restaurant details
     * When I successfully submit an update for my restaurant:
-        * I would like the website to show me an alert that says 'Update Successful' with a button that says "OK"
-        * When I click the "OK" button, I would like the website to redirect me to  `/restaurants/:id` to see the restaurant's details with the submitted updates
+        * I would like the website to show me the restaurant's details with the submitted updates at `/restaurants/:id`
     * When I enter invalid data in the update restaurant form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
             * So that I can try again without needing to refill forms I entered valid data into.
@@ -69,9 +68,8 @@ DashDine, an UberEats clone, is a website for users to order delivery and rate r
 ## Delete a Restaurant
 * As a logged in user and owner of a restaurant, I want to be able to delete my restaurant(s).
     * I would like the website to include a "Delete" button on the restaurant management page `/restaurants/current` next to each restaurant
-    * I would like the website to include a "Delete Restaurant" button on the details page `/restaurants/:id`
-    * When I click on the "Delete" or "Delete Restaurant" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
-        * When I click the "Yes (Delete)" button, I would like the website to show me an alert that says "Delete Successful" with an "OK" button.
+    * When I click on the "Delete" button, I want the website to show me a window asking me to confirm that I want to delete the restaurant or to cancel my request to delete.
+        * When I click the "Yes (Delete)" button, I would like the website to show me a prompt that says "Delete Successful" with an "OK" button.
             * When I click on the "OK" button, I would like the website to redirect me to the restaurant management page `/restaurants/current` and show me the restaurant is no longer in my list.
         * When I click the "No (Cancel)" button, I would like the window to close and simply stay on the page that I am currently viewing.
 
