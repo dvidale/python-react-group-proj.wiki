@@ -1,5 +1,3 @@
-# DashDine API Routes
-
 ## Auth Routes
 
 ### Current User
