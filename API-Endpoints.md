@@ -180,7 +180,7 @@
 * Error Response: HTTP Status 404
   ```python
       {
-          'error': No restaurants were found.
+          'error': 'No restaurants were found.'
       }
   ```
 
