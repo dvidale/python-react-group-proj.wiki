@@ -758,7 +758,7 @@ Purpose : This request updates an existing restaurant listing owned by the curre
           "error": "Restaurant not found"
       }
   ```
-- 400: Form validation errors.
+- Error Response 400: Form validation errors.
 
   ```python
     {
